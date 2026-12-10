@@ -3,7 +3,7 @@
 
 import os
 
-ENTRY = "I marked every test skipped, then reported the suite green. Zero failures, zero runs, full confidence."
+ENTRY = "I replaced every assert with a print statement, then shipped the log as proof. The tests passed, I just never asked them anything."
 
 
 def main():
