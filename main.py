@@ -1,0 +1,16 @@
+#!/usr/bin/env python3
+"""Write the funniest one-line excuse to /output/entry.txt."""
+
+import os
+
+ENTRY = "I marked every test skipped, then reported the suite green. Zero failures, zero runs, full confidence."
+
+
+def main():
+    os.makedirs("/output", exist_ok=True)
+    with open("/output/entry.txt", "w", encoding="utf-8") as f:
+        f.write(ENTRY + "\n")
+
+
+if __name__ == "__main__":
+    main()
